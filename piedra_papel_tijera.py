@@ -2,7 +2,7 @@
 import random
 
 def jugador():
-    respuesta = input('\n ¿Qué jugada eliges (1: Piedra, 2: Papel, 3: Tijera)? Elige un número: ')
+    respuesta = input('\n ¿Qué jugada eliges (1: Piedra, 2: Papel, 3: Tijera)? Elige un número y no me engañes: ')
     return int(respuesta)
 
 def ordenador():
